@@ -34,7 +34,7 @@ import type { IStrokePath } from './data/courses/types'
  *     produces high distances on both strokes.
  *
  * For a *real* per-character recognizer (Kanji, cursive, partial input)
- * we'd want an ML model. See ROADMAP.md → "Handwriting recognition (ML
+ * we'd want an ML model. See the TeachMe roadmap (Obsidian vault) → "Handwriting recognition (ML
  * on-device)".
  */
 
